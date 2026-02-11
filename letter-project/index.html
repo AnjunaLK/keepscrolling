@@ -3,23 +3,49 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Letter for Him</title>
+    <title>Will You Be My Valentine?</title>
     <link rel="stylesheet" href="style.css">
-    <!-- Lottie library -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.10.0/lottie.min.js"></script>
 </head>
 <body>
-    <div class="scroll-container">
-        <div class="scroll-content">
-            <div class="letter-text" id="letter-text">
-                <!-- Your letter will go here -->
-                <p>Dear [His Name],</p>
-                <p>Your gentle heart inspired this small gesture…</p>
-                <p>...</p>
+    <header class="hero">
+        <h1>Hey Love, keep scrolling 🌷</h1>
+        <p>Each step opens a new flower, all the way to my question at the end.</p>
+    </header>
+
+    <main class="story" id="story">
+        <section class="chapter" id="chapter-1">
+            <h2>First Bloom</h2>
+            <p>Every smile from you feels like spring showing up early.</p>
+            <div class="flower-garden" data-garden="1"></div>
+            <div id="buds" class="lottie-strip"></div>
+        </section>
+
+        <section class="chapter" id="chapter-2">
+            <h2>Second Bloom</h2>
+            <p>The more I know you, the more everything around me opens up.</p>
+            <div class="flower-garden" data-garden="2"></div>
+            <div id="blooms" class="lottie-strip"></div>
+        </section>
+
+        <section class="chapter" id="chapter-3">
+            <h2>Final Bloom</h2>
+            <p>I saved the brightest bouquet for the end, because that's where the big question lives.</p>
+            <div class="flower-garden" data-garden="3"></div>
+            <div id="petals" class="lottie-strip"></div>
+        </section>
+    </main>
+
+    <div class="valentine-modal" id="valentine-modal" aria-hidden="true">
+        <div class="valentine-card">
+            <div id="bouquet" class="bouquet-animation"></div>
+            <h2>Will you be my Valentine? 💐</h2>
+            <p>You + me + flowers in full bloom sounds perfect to me.</p>
+            <div class="actions">
+                <button id="yes-btn">Yes, absolutely 💖</button>
+                <button id="sweet-btn">Need one more flower 🌼</button>
             </div>
-            <div id="buds" class="lottie-placeholder"></div>
-            <div id="blooms" class="lottie-placeholder"></div>
-            <div id="petals" class="lottie-placeholder"></div>
+            <p id="response" class="response"></p>
         </div>
     </div>
 
